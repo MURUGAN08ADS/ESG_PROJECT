@@ -1,6 +1,8 @@
-# ESG Sustainability Intelligence
+# ESG_PROJECT
 
-A local-first ESG reporting MVP for document ingestion, questionnaire drafting, source traceability, deterministic calculations, review checkpoints, and downloadable reports.
+**ESG Sustainability Intelligence** is a local-first ESG reporting MVP for document ingestion, questionnaire drafting, source traceability, deterministic calculations, review checkpoints, and downloadable reports.
+
+Repository: [MURUGAN08ADS/ESG_PROJECT](https://github.com/MURUGAN08ADS/ESG_PROJECT).
 
 ## What works today
 
@@ -105,7 +107,7 @@ The benchmark uses Microsoft's public [Environmental Sustainability Report Data 
 | Auto-fill accuracy (no-key workflow run) | 0/12 (0%) | Ran the app workflow without `LLM_API_KEY`; compared returned answers with the expected answers. |
 | Evidence coverage (no-key workflow run) | 0/12 (0%) | Counted non-empty answers with a non-empty set of valid evidence IDs. |
 | Validation pass rate (no-key workflow run) | 0/12 (0%) | Counted answers with draft/approved status and valid evidence IDs; no calculation items were submitted. |
-| Auto-fill accuracy (configured-key rerun) | 0/12 (0%) | The app workflow failed with provider HTTP 429 before returning answer records; no expected answers were answered correctly. |
+| Auto-fill accuracy (configured-key rerun) | N/A | The app workflow failed with provider HTTP 429 before returning answer records, so answer accuracy could not be measured. |
 | Evidence coverage (configured-key rerun) | N/A | No answer records were returned, so the evaluator had a zero-item denominator. |
 | Validation pass rate (configured-key rerun) | N/A | No answer records or calculation items were returned for verification. |
 
@@ -146,5 +148,3 @@ See [.env.example](.env.example). Never commit provider keys or confidential sou
 ## Demo and deployment
 
 The app is locally runnable through Docker Compose. No public deployment, screenshots, or demo-video URL are claimed in this MVP.
-
-# ESG_PROJECT
